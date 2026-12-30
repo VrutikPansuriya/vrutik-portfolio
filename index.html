@@ -237,8 +237,9 @@
       </a>
       <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="#work">Professional Projects</a>
-        <a href="#personal">Personal projects</a>
+        <a href="#work">Work</a>
+        <a href="#plugins">Plugins</a>
+        <a href="#personal">Personal</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
@@ -315,19 +316,57 @@
       </div>
     </section>
 
+    <section id="plugins">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div><div class="eyebrow">02 / Unreal Engine Plugins</div><h2>Tools built for Unreal developers.</h2></div>
+          <p class="section-intro">Production-grade C++ &amp; Slate plugins engineered for performance profiling, runtime debugging, and optimization—both submitted to Fab and pending approval.</p>
+        </div>
+        <div class="projects">
+          <article class="project-card featured reveal">
+            <a class="project-art" href="projects/perfdoctor.html" aria-label="View PerfDoctor plugin details">
+              <img class="project-thumbnail" src="assets/perfdoctor.jpg" alt="PerfDoctor Unreal Engine performance profiler plugin banner" loading="lazy" />
+            </a>
+            <div class="project-content">
+              <div class="project-kicker">01 / VPGameTech · UE5 C++ Plugin · Fab (Pending Approval)</div>
+              <h3><a href="projects/perfdoctor.html">PerfDoctor ↗</a></h3>
+              <p>A 3-module C++ performance profiler, hitch forensics suite, editor auditor, and PULSE significance-ranked crowd optimizer featuring an 8-tab Slate UI, 6-stage Auto-Triage, 3D viewport pins, and 7 undoable batch optimizers.</p>
+              <div class="project-role"><strong>Status:</strong> Submitted to Fab (Pending Approval) — scaled 250+ animated NPCs from 28–30 FPS to 67–88 FPS in testing.</div>
+              <div class="tag-list"><span class="tag">Unreal C++</span><span class="tag">Slate UI</span><span class="tag">4-Thread Profiler</span><span class="tag">PULSE Crowd</span><span class="tag">Editor Audit</span><span class="tag">Fab Pending</span></div>
+              <div class="project-links"><a class="text-link" href="projects/perfdoctor.html">View case study <span>↗</span></a><a class="text-link" href="https://github.com/VrutikPansuriya/PerfDoctor-Docs" target="_blank" rel="noopener noreferrer">Documentation <span>↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card featured reveal">
+            <a class="project-art" href="projects/quickwatch.html" aria-label="View QuickWatch plugin details">
+              <img class="project-thumbnail" src="assets/quickwatch.png" alt="QuickWatch Unreal Engine runtime debug suite banner" loading="lazy" />
+            </a>
+            <div class="project-content">
+              <div class="project-kicker">02 / VPGameTech · UE5 C++ Plugin · Fab (Pending Approval)</div>
+              <h3><a href="projects/quickwatch.html">QuickWatch ↗</a></h3>
+              <p>A zero-dependency 9-tab in-game Slate debug suite replacing Print String spam with a live 3D Aim Picker, type-safe variable graphs, conditional watchpoints, opt-in function profiling, multi-PIE replication diffing, and JSON/Markdown session reports.</p>
+              <div class="project-role"><strong>Status:</strong> Submitted to Fab (Pending Approval) — works in Blueprint &amp; C++ projects and compiles out automatically in Shipping builds.</div>
+              <div class="tag-list"><span class="tag">Unreal C++</span><span class="tag">Slate UI</span><span class="tag">3D Aim Picker</span><span class="tag">Live Graphs</span><span class="tag">Multiplayer Debug</span><span class="tag">Fab Pending</span></div>
+              <div class="project-links"><a class="text-link" href="projects/quickwatch.html">View case study <span>↗</span></a><a class="text-link" href="https://docs.google.com/document/d/1nGCD6lafI_VicNyrCHQ6uVrmJxkvqnXmGD8xc_GzzYM/edit" target="_blank" rel="noopener noreferrer">Documentation <span>↗</span></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="personal">
       <div class="wrap">
         <div class="section-heading reveal">
-          <div><div class="eyebrow">02 / Personal projects</div><h2>Experiments built on my own.</h2></div>
+          <div><div class="eyebrow">03 / Personal projects</div><h2>Experiments built on my own.</h2></div>
           <p class="section-intro">Independent gameplay prototypes where I explore combat feel, enemy behaviour, and connected gameplay systems.</p>
         </div>
         <div class="projects">
-          <article class="project-card featured reveal"><a class="project-art" href="projects/perfdoctor.html" aria-label="View PerfDoctor v1.0 project details"><img class="project-thumbnail" src="assets/perfdoctor.jpg" alt="PerfDoctor v1.0 Unreal Engine 5.8 plugin thumbnail" loading="lazy" /></a><div class="project-content"><div class="project-kicker">01 / VPGameTech · C++ Plugin · Unreal Engine 5.8</div><h3><a href="projects/perfdoctor.html">PerfDoctor v1.0 ↗</a></h3><p>Native C++ Unreal Engine 5.8 performance profiler, bottleneck diagnostics, GPU/RAM intelligence, PULSE crowd &amp; occlusion scheduler, 7 Editor batch optimizers, and shipping-safe runtime optimization components.</p><div class="project-role"><strong>My role:</strong> Solo C++ Plugin Architect &amp; Publisher (VPGameTech) — designed and engineered all 3 C++ modules, Slate UI, profiling pipelines, and documentation.</div><div class="tag-list"><span class="tag">Unreal Engine 5.8</span><span class="tag">C++</span><span class="tag">Slate UI</span><span class="tag">Profiler</span><span class="tag">Optimization</span><span class="tag">Fab</span></div><div class="project-links"><a class="text-link" href="https://github.com/VrutikPansuriya/PerfDoctor-Docs" target="_blank" rel="noopener noreferrer">Documentation <span>↗</span></a></div></div></article><article class="project-card featured reveal">
+          <article class="project-card featured reveal">
             <a class="project-art" href="projects/soulslike-combat.html" aria-label="View Souls-like Combat project details">
               <img class="project-thumbnail" src="assets/soulslike-combat.jpg" alt="Souls-like Combat Systems gameplay thumbnail" loading="lazy" />
             </a>
             <div class="project-content">
-              <div class="project-kicker">02 / Personal project · Third-person action</div>
+              <div class="project-kicker">01 / Personal project · Third-person action</div>
               <h3><a href="projects/soulslike-combat.html">Souls-like Combat Systems ↗</a></h3>
               <p>A third-person action prototype inspired by challenging action games, focused on responsive melee combat, target locking, dodge mechanics, adaptive health and damage, enemy perception, boss behaviour, and interactive water mechanics.</p>
               <div class="project-role"><strong>My role:</strong> Personal Project Gameplay Programmer — designed and implemented the core combat, player abilities, health and damage logic, enemy AI behaviours, and interaction systems.</div>
@@ -341,7 +380,7 @@
 
     <section id="about">
       <div class="wrap about-grid">
-        <div class="reveal"><div class="eyebrow">03 / About</div><h2 style="font-size:clamp(2.25rem,4vw,3.5rem);line-height:1.04;letter-spacing:-.07em;margin:10px 0 0;">Engineer by training. Game developer by choice.</h2></div>
+        <div class="reveal"><div class="eyebrow">04 / About</div><h2 style="font-size:clamp(2.25rem,4vw,3.5rem);line-height:1.04;letter-spacing:-.07em;margin:10px 0 0;">Engineer by training. Game developer by choice.</h2></div>
         <div class="reveal">
           <p class="about-lead">I enjoy solving the technical problems that make a game feel <strong>responsive, believable, and fun to play.</strong></p>
           <p class="about-copy">My background is in Electrical Engineering, but my focus shifted to game development and real-time interactive systems. Working primarily in Unreal Engine, I've contributed to FPS, train simulation, and third-person action projects — taking features from gameplay requirements through implementation, debugging, optimization, and build preparation.</p>
@@ -352,7 +391,7 @@
 
     <section id="skills">
       <div class="wrap">
-        <div class="section-heading reveal"><div><div class="eyebrow">04 / Technical toolkit</div><h2>What I work with.</h2></div><p class="section-intro">A practical mix of gameplay programming, AI, optimization, and platform integration.</p></div>
+        <div class="section-heading reveal"><div><div class="eyebrow">05 / Technical toolkit</div><h2>What I work with.</h2></div><p class="section-intro">A practical mix of gameplay programming, AI, custom Slate tools, optimization, and platform integration.</p></div>
         <div class="skill-layout">
           <div class="skill-box reveal"><span class="skill-number">01 — ENGINE & PROGRAMMING</span><h3>Unreal Engine Development</h3><p>Unreal Engine 5 · C++ · Blueprints · Gameplay Framework · Actor Components · Data Assets · Debugging</p></div>
           <div class="skill-box reveal"><span class="skill-number">02 — GAMEPLAY SYSTEMS</span><h3>Gameplay & Combat</h3><p>Weapon systems · Damage models · Melee combat · Dodge & target lock · Interaction systems · Inventory and quest logic · UI programming</p></div>
@@ -364,7 +403,7 @@
 
     <section class="experience" id="experience">
       <div class="wrap">
-        <div class="section-heading reveal"><div><div class="eyebrow">05 / Experience</div><h2>How I contribute.</h2></div><p class="section-intro">From individual mechanics to broader technical ownership in small game-development teams.</p></div>
+        <div class="section-heading reveal"><div><div class="eyebrow">06 / Experience</div><h2>How I contribute.</h2></div><p class="section-intro">From individual mechanics to broader technical ownership in small game-development teams.</p></div>
         <div class="experience-row reveal">
           <div class="exp-date">GAME DEVELOPMENT</div>
           <div><h3 class="exp-title">Game Programmer &amp; Unreal Engine Developer</h3><div class="exp-subtitle">Xorbix Studio · May 2025 – Present</div><p class="exp-description">Implemented and maintained core gameplay features across FPS and simulation projects. Collaborated with designers and developers, supported junior team members, investigated performance and packaging issues, and helped prepare builds for PC and console-related delivery workflows.</p></div>
@@ -379,7 +418,7 @@
     <section class="resume-section" id="resume">
       <div class="wrap resume-layout reveal">
         <div>
-          <div class="eyebrow">06 / Resume</div>
+          <div class="eyebrow">07 / Resume</div>
           <h2>More about my experience.</h2>
           <p>Download my resume for a concise overview of my Unreal Engine gameplay programming experience, professional projects, technical skills, and education.</p>
         </div>
@@ -410,7 +449,7 @@
         </aside>
 
         <div class="contact-content reveal">
-          <div class="eyebrow">07 / Contact</div>
+          <div class="eyebrow">08 / Contact</div>
           <h2>Let's build something worth playing.</h2>
           <p>I'm a Game Programmer &amp; Unreal Engine Developer who enjoys building responsive mechanics, intelligent AI, and gameplay systems that bring a game world to life.</p>
           <p>I'm interested in gameplay programming opportunities and collaborations with teams creating memorable interactive experiences. Feel free to reach out to discuss a role, a project, or a technical challenge.</p>
